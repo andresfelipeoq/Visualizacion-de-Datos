@@ -2,6 +2,8 @@
 
 # Visualización de Datos
 
+https://andresfelipeoq.github.io/Visualizacion-de-Datos/
+
 **Sitio web interactivo con 5 unidades: de los fundamentos del diseño visual a la visualización aplicada a la inteligencia artificial.**
 
 Docente: Ingeniero de Software Andrés Felipe Osorio Quintero
@@ -64,28 +66,6 @@ Proyecto construido con **HTML5**, **CSS3** y **JavaScript** puro, sin librería
 - **Eventos:** `addEventListener` con delegación de eventos para clic y entrada de texto.
 - **Seguridad:** función `esc` que escapa caracteres especiales antes de insertar texto.
 
-## Estructura
 
-```text
-visualizacion-datos/
-├── index.html     Estructura de la página
-├── styles.css     Estilos, variables y diseño responsive
-├── script.js      Datos de las unidades y comportamiento
-└── README.md      Documentación
-```
 
-## Editar el contenido
 
-El texto está en el arreglo `DATA` de `script.js`. Cada tema tiene esta forma:
-
-```js
-L("Nombre del tema", "Qué es", "Por qué importa hacia el futuro")
-```
-
----
-
-<div align="center">
-
-*Un buen gráfico vale más que mil filas de datos.*
-
-</div>
